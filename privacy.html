@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — AI LaTeX to Word &amp; Docs</title>
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5b6577; --line:#e3e8f0; --bg:#ffffff;
+    --accent:#4f46e5; --soft:#f6f7fb;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 96px}
+  header{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:36px}
+  .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;
+         background:rgba(79,70,229,.09);color:#4338ca;font-size:12.5px;font-weight:700;
+         letter-spacing:.06em;text-transform:uppercase}
+  h1{margin:18px 0 0;font-size:36px;line-height:1.15;letter-spacing:-.02em}
+  .meta{margin:12px 0 0;font-size:14px;color:var(--muted)}
+  h2{margin:44px 0 12px;font-size:21px;line-height:1.3;letter-spacing:-.01em}
+  h3{margin:26px 0 8px;font-size:16.5px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 16px;padding-left:22px}
+  li{margin:0 0 8px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(79,70,229,.28)}
+  a:hover{border-bottom-color:var(--accent)}
+  .card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:20px 0}
+  .card p:last-child{margin-bottom:0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+  .grid .card{margin:0}
+  .grid h3{margin-top:0}
+  code{background:#eef1f7;border-radius:5px;padding:2px 6px;font:13.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  table{width:100%;border-collapse:collapse;margin:16px 0 22px;font-size:15px}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+  .ok{color:#047857;font-weight:600}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  hr{border:0;border-top:1px solid var(--line);margin:44px 0}
+  @media (max-width:640px){
+    .wrap{padding:36px 18px 72px}
+    h1{font-size:28px}
+    .grid{grid-template-columns:1fr}
+  }
+  @media print{ body{font-size:12pt} a{border:0;color:inherit} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="badge">Privacy policy</span>
+  <h1>AI LaTeX to Word &amp; Docs</h1>
+  <p class="meta">Chrome extension · Effective 1 December 2026 · Last updated 1 December 2026</p>
+</header>
+
+<p>This policy explains what the <strong>AI LaTeX to Word &amp; Docs</strong> Chrome extension ("the extension") does with your data. It is written to be read in full in about two minutes.</p>
+
+<div class="card">
+  <p><strong>The short version:</strong> the extension has no account, no server and no analytics. It does not store or transmit the text you paste, except for one specific case described in section 3: in Google Docs mode, the LaTeX of each formula is sent to an external image renderer so that a picture of the formula can be generated.</p>
+</div>
+
+<h2>1. Who is responsible</h2>
+<p>The extension is published by an independent developer, Tomasz Morawiec. For any privacy question, contact: <a href="https://buymeacoffee.com/morawiec" rel="noopener">buymeacoffee.com/morawiec</a> (the same page linked in the extension footer). This policy applies only to the extension; it does not cover Google Docs, Microsoft Word or any AI chat service you copy text from.</p>
+
+<h2>2. What the extension processes</h2>
+<ul>
+  <li><strong>Text you paste into the extension window.</strong> It is held in memory while the popup is open, converted, and written to your clipboard. It is not saved anywhere.</li>
+  <li><strong>Text you have selected on the active page</strong>, and only after you click the extension icon. This is used to prefill the input box so you do not have to paste twice. Nothing on the page is read at any other moment, and no page content is retained.</li>
+  <li><strong>The converted result</strong>, which is written to your system clipboard when you press the convert button.</li>
+</ul>
+
+<h2>3. What leaves your device</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Word mode</h3>
+    <p class="ok">Nothing leaves your device.</p>
+    <p>Formulas are converted locally by a math library bundled inside the extension. The extension makes no network requests in this mode.</p>
+  </div>
+  <div class="card">
+    <h3>Google Docs mode</h3>
+    <p><strong>The LaTeX source of each formula is sent to an external service.</strong></p>
+    <p>Google Docs cannot convert pasted LaTeX into an equation, so formulas are pasted as images. Each image is requested from <code>latex.codecogs.com</code>, and the formula's LaTeX is part of that request's URL.</p>
+  </div>
+</div>
+<p>For that request, the third-party service receives the formula text, your IP address and standard HTTP headers (such as your browser's user agent). It does not receive the rest of your document, your name, or any identifier from the extension. CodeCogs is an independent operator with its own privacy policy: <a href="https://www.codecogs.com/" rel="noopener">codecogs.com</a>.</p>
+<p>If you do not want any formula text to leave your device, use Word mode, or do not use the extension for material you cannot share with a third party.</p>
+
+<h2>4. What the extension does not do</h2>
+<table>
+  <tr><th>Practice</th><th>Status</th></tr>
+  <tr><td>Collecting analytics, telemetry or usage statistics</td><td class="ok">No</td></tr>
+  <tr><td>Creating an account or requiring a sign-in</td><td class="ok">No</td></tr>
+  <tr><td>Storing your text, documents or selections</td><td class="ok">No</td></tr>
+  <tr><td>Reading pages without you clicking the icon</td><td class="ok">No</td></tr>
+  <tr><td>Selling, renting or sharing data with advertisers or data brokers</td><td class="ok">No</td></tr>
+  <tr><td>Displaying ads or injecting content into pages</td><td class="ok">No</td></tr>
+  <tr><td>Using your data to train AI models</td><td class="ok">No</td></tr>
+</table>
+
+<h2>5. Permissions and why they are needed</h2>
+<ul>
+  <li><code>clipboardWrite</code> — to place the converted rich text on your clipboard when you press the convert button. Nothing is read from the clipboard.</li>
+  <li><code>activeTab</code> — to reach the current tab, and only after you click the extension icon.</li>
+  <li><code>scripting</code> — to run one short script that reads the text you have selected on that tab, so the input box can be prefilled.</li>
+</ul>
+<p>The extension requests no host permissions. It has no access to the content of websites in the background.</p>
+
+<h2>6. Retention and deletion</h2>
+<p>There is nothing to retain: no text is written to disk or to browser storage, and the popup's contents disappear when it closes. Because no personal data is stored, there is no data to export, correct or delete. If you uninstall the extension, no copy of your data remains anywhere.</p>
+
+<h2>7. Your rights under the GDPR</h2>
+<p>Because the extension stores no personal data, the developer holds no personal data about you that could be accessed, corrected, exported or erased. For the Google Docs mode requests described in section 3, the third-party renderer acts as an independent controller of the technical data in those requests; you can exercise your rights towards it directly. If you are in the EU/EEA and believe your data has been handled incorrectly, you may contact the developer at the address in section 1 or lodge a complaint with your national supervisory authority (in Poland: UODO, <a href="https://uodo.gov.pl/" rel="noopener">uodo.gov.pl</a>).</p>
+
+<h2>8. Children</h2>
+<p>The extension is not directed at children under 13 and does not knowingly process their data.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If the extension's behaviour changes in a way that affects this policy — for example, adding an optional paid feature or a different formula renderer — this page will be updated and the "last updated" date above changed. Material changes will also be noted in the extension's Chrome Web Store listing.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy, or a request relating to your data: <a href="https://buymeacoffee.com/morawiec" rel="noopener">buymeacoffee.com/morawiec</a>.</p>
+
+<hr>
+
+<h2 lang="pl">Polityka prywatności — wersja polska</h2>
+<div lang="pl">
+<p><strong>W skrócie:</strong> rozszerzenie nie ma konta, serwera ani analityki. Nie przechowuje i nie wysyła wklejanego tekstu — z jednym wyjątkiem opisanym poniżej: w trybie Google Docs LaTeX każdego wzoru trafia do zewnętrznego serwisu renderującego obrazki.</p>
+
+<h3>Co rozszerzenie przetwarza</h3>
+<ul>
+  <li>Tekst wklejony do okna rozszerzenia — trzymany tylko w pamięci, dopóki okno jest otwarte, i zapisywany do schowka po kliknięciu przycisku.</li>
+  <li>Tekst zaznaczony na stronie — <strong>wyłącznie po kliknięciu ikony rozszerzenia</strong>, żeby wstępnie wypełnić pole. Poza tym momentem rozszerzenie nie czyta zawartości stron.</li>
+  <li>Wynik konwersji — trafia do schowka systemowego.</li>
+</ul>
+
+<h3>Co opuszcza Twój komputer</h3>
+<ul>
+  <li><strong>Tryb Word:</strong> nic. Wzory konwertuje biblioteka dołączona do rozszerzenia, lokalnie, bez połączeń sieciowych.</li>
+  <li><strong>Tryb Google Docs:</strong> LaTeX każdego wzoru jest częścią adresu żądania obrazka kierowanego do <code>latex.codecogs.com</code>. Serwis ten otrzymuje tekst wzoru, Twój adres IP i standardowe nagłówki HTTP. Nie otrzymuje reszty dokumentu ani żadnego identyfikatora z rozszerzenia. Jeśli nie chcesz wysyłać wzorów na zewnątrz, użyj trybu Word.</li>
+</ul>
+
+<h3>Czego rozszerzenie nie robi</h3>
+<p>Nie zbiera analityki, nie wymaga konta, nie przechowuje tekstu, nie czyta stron bez kliknięcia, nie sprzedaje danych, nie wyświetla reklam, nie używa danych do trenowania modeli AI.</p>
+
+<h3>Uprawnienia</h3>
+<p><code>clipboardWrite</code> — zapis wyniku do schowka. <code>activeTab</code> — dostęp do bieżącej karty po kliknięciu ikony. <code>scripting</code> — odczyt zaznaczonego tekstu na tej karcie. Rozszerzenie nie prosi o uprawnienia do witryn.</p>
+
+<h3>Retencja i prawa</h3>
+<p>Nie ma czego przechowywać — dane nie są zapisywane na dysku ani w pamięci przeglądarki. Nie ma więc danych do wglądu, poprawienia ani usunięcia. W sprawie danych technicznych wysyłanych w trybie Docs (sekcja 3 wersji angielskiej) możesz zgłosić się bezpośrednio do operatora serwisu renderującego. Skargi: Prezes UODO, <a href="https://uodo.gov.pl/" rel="noopener">uodo.gov.pl</a>.</p>
+
+<h3>Kontakt</h3>
+<p><a href="https://buymeacoffee.com/morawiec" rel="noopener">buymeacoffee.com/morawiec</a></p>
+</div>
+
+<footer>
+  AI LaTeX to Word &amp; Docs · Privacy policy · Effective 1 December 2026
+</footer>
+
+</div>
+</body>
+</html>
